@@ -28,3 +28,6 @@ output/raw/*
 # output/changes.json
 # output/icons/original/**
 # output/icons/clean/**
+# Build .NET local
+**/bin/
+**/obj/

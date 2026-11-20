@@ -1,0 +1,5 @@
+# Scripts exécutés dans le conteneur Linux : toujours en LF (sinon « bash: No such file or directory »)
+*.sh text eol=lf
+
+*.pak binary
+*.png binary
