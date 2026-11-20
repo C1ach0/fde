@@ -4164,6 +4164,100 @@
       }
     }
   ],
+  "EmplacedAAC": [
+    {
+      "Source": "AssemblyItems",
+      "ObjectPath": "War/Content/Blueprints/Structures/Facilities/BPFacilityVehicleFactory1",
+      "Facility": "BPFacilityVehicleFactory1",
+      "Modification": "EFortModificationType::ArtilleryFactory",
+      "ProductionLocation": "BPFacilityVehicleFactory1 / EFortModificationType::ArtilleryFactory",
+      "JsonPath": "$[2].Properties.Modifications[1].Value.AssemblyItems[11]",
+      "OutputType": "Structure",
+      "Conversion": {
+        "ItemInput": [
+          {
+            "CodeName": "FacilityMaterials2",
+            "Quantity": 30,
+            "Limit": 0
+          },
+          {
+            "CodeName": "FacilityMaterials4",
+            "Quantity": 10,
+            "Limit": 0
+          },
+          {
+            "CodeName": "FacilityMaterials7",
+            "Quantity": 20,
+            "Limit": 0
+          }
+        ],
+        "CrateInput": [],
+        "LiquidInput": [],
+        "VehicleInput": [],
+        "ItemOutput": [],
+        "CrateOutput": [],
+        "LiquidOutput": [],
+        "VehicleOutput": [],
+        "StructureOutput": [
+          {
+            "CodeName": "EmplacedAAC",
+            "Quantity": 1,
+            "Limit": 0
+          }
+        ],
+        "Duration": 600,
+        "PowerDelta": -2000,
+        "bConsumeResourceNodes": false
+      }
+    }
+  ],
+  "EmplacedAAW": [
+    {
+      "Source": "AssemblyItems",
+      "ObjectPath": "War/Content/Blueprints/Structures/Facilities/BPFacilityVehicleFactory1",
+      "Facility": "BPFacilityVehicleFactory1",
+      "Modification": "EFortModificationType::ArtilleryFactory",
+      "ProductionLocation": "BPFacilityVehicleFactory1 / EFortModificationType::ArtilleryFactory",
+      "JsonPath": "$[2].Properties.Modifications[1].Value.AssemblyItems[12]",
+      "OutputType": "Structure",
+      "Conversion": {
+        "ItemInput": [
+          {
+            "CodeName": "FacilityMaterials2",
+            "Quantity": 30,
+            "Limit": 0
+          },
+          {
+            "CodeName": "FacilityMaterials4",
+            "Quantity": 10,
+            "Limit": 0
+          },
+          {
+            "CodeName": "FacilityMaterials7",
+            "Quantity": 20,
+            "Limit": 0
+          }
+        ],
+        "CrateInput": [],
+        "LiquidInput": [],
+        "VehicleInput": [],
+        "ItemOutput": [],
+        "CrateOutput": [],
+        "LiquidOutput": [],
+        "VehicleOutput": [],
+        "StructureOutput": [
+          {
+            "CodeName": "EmplacedAAW",
+            "Quantity": 1,
+            "Limit": 0
+          }
+        ],
+        "Duration": 600,
+        "PowerDelta": -2000,
+        "bConsumeResourceNodes": false
+      }
+    }
+  ],
   "EmplacedATLargeW": [
     {
       "Source": "AssemblyItems",
@@ -4201,100 +4295,6 @@
         "StructureOutput": [
           {
             "CodeName": "EmplacedATLargeW",
-            "Quantity": 1,
-            "Limit": 0
-          }
-        ],
-        "Duration": 600,
-        "PowerDelta": -2000,
-        "bConsumeResourceNodes": false
-      }
-    }
-  ],
-  "EmplacedAircraftC": [
-    {
-      "Source": "AssemblyItems",
-      "ObjectPath": "War/Content/Blueprints/Structures/Facilities/BPFacilityVehicleFactory1",
-      "Facility": "BPFacilityVehicleFactory1",
-      "Modification": "EFortModificationType::ArtilleryFactory",
-      "ProductionLocation": "BPFacilityVehicleFactory1 / EFortModificationType::ArtilleryFactory",
-      "JsonPath": "$[2].Properties.Modifications[1].Value.AssemblyItems[11]",
-      "OutputType": "Structure",
-      "Conversion": {
-        "ItemInput": [
-          {
-            "CodeName": "FacilityMaterials2",
-            "Quantity": 30,
-            "Limit": 0
-          },
-          {
-            "CodeName": "Facilitymaterials4",
-            "Quantity": 10,
-            "Limit": 0
-          },
-          {
-            "CodeName": "FacilityMaterials7",
-            "Quantity": 20,
-            "Limit": 0
-          }
-        ],
-        "CrateInput": [],
-        "LiquidInput": [],
-        "VehicleInput": [],
-        "ItemOutput": [],
-        "CrateOutput": [],
-        "LiquidOutput": [],
-        "VehicleOutput": [],
-        "StructureOutput": [
-          {
-            "CodeName": "EmplacedAircraftC",
-            "Quantity": 1,
-            "Limit": 0
-          }
-        ],
-        "Duration": 600,
-        "PowerDelta": -2000,
-        "bConsumeResourceNodes": false
-      }
-    }
-  ],
-  "EmplacedAircraftW": [
-    {
-      "Source": "AssemblyItems",
-      "ObjectPath": "War/Content/Blueprints/Structures/Facilities/BPFacilityVehicleFactory1",
-      "Facility": "BPFacilityVehicleFactory1",
-      "Modification": "EFortModificationType::ArtilleryFactory",
-      "ProductionLocation": "BPFacilityVehicleFactory1 / EFortModificationType::ArtilleryFactory",
-      "JsonPath": "$[2].Properties.Modifications[1].Value.AssemblyItems[12]",
-      "OutputType": "Structure",
-      "Conversion": {
-        "ItemInput": [
-          {
-            "CodeName": "FacilityMaterials2",
-            "Quantity": 30,
-            "Limit": 0
-          },
-          {
-            "CodeName": "Facilitymaterials4",
-            "Quantity": 10,
-            "Limit": 0
-          },
-          {
-            "CodeName": "FacilityMaterials7",
-            "Quantity": 20,
-            "Limit": 0
-          }
-        ],
-        "CrateInput": [],
-        "LiquidInput": [],
-        "VehicleInput": [],
-        "ItemOutput": [],
-        "CrateOutput": [],
-        "LiquidOutput": [],
-        "VehicleOutput": [],
-        "StructureOutput": [
-          {
-            "CodeName": "EmplacedAircraftW",
             "Quantity": 1,
             "Limit": 0
           }
@@ -6607,11 +6607,11 @@
         "ItemInput": [
           {
             "CodeName": "Cloth",
-            "Quantity": 50
+            "Quantity": 100
           },
           {
             "CodeName": "Wood",
-            "Quantity": 15
+            "Quantity": 35
           }
         ],
         "CrateInput": [],
@@ -6624,7 +6624,7 @@
         ],
         "CrateOutput": [],
         "LiquidOutput": [],
-        "Duration": 100.0
+        "Duration": 50.0
       }
     }
   ],
@@ -7809,6 +7809,48 @@
         ],
         "StructureOutput": [],
         "Duration": 21600,
+        "PowerDelta": -10000,
+        "bConsumeResourceNodes": false
+      }
+    }
+  ],
+  "LargeShipLiquidShip": [
+    {
+      "Source": "AssemblyItems",
+      "ObjectPath": "War/Content/Blueprints/Structures/Facilities/BPFacilityVehicleFactory3",
+      "Facility": "BPFacilityVehicleFactory3",
+      "Modification": null,
+      "ProductionLocation": "BPFacilityVehicleFactory3",
+      "JsonPath": "$[2].Properties.AssemblyItems[11]",
+      "OutputType": "Vehicle",
+      "Conversion": {
+        "ItemInput": [
+          {
+            "CodeName": "ShipPart1",
+            "Quantity": 8,
+            "Limit": 0
+          },
+          {
+            "CodeName": "ShipPart2",
+            "Quantity": 15,
+            "Limit": 0
+          }
+        ],
+        "CrateInput": [],
+        "LiquidInput": [],
+        "VehicleInput": [],
+        "ItemOutput": [],
+        "CrateOutput": [],
+        "LiquidOutput": [],
+        "VehicleOutput": [
+          {
+            "CodeName": "LargeShipLiquidShip",
+            "Quantity": 1,
+            "Limit": 0
+          }
+        ],
+        "StructureOutput": [],
+        "Duration": 14400,
         "PowerDelta": -10000,
         "bConsumeResourceNodes": false
       }

@@ -9,7 +9,7 @@
       "Y": 2
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Camp Omicron",
@@ -258,7 +258,7 @@
       "Y": 0
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Belaying Trace",
@@ -475,7 +475,7 @@
       "Y": 3
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Ashtown",
@@ -688,7 +688,7 @@
       "Y": -3
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Basinhome",
@@ -877,7 +877,7 @@
       "Y": -1
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Cragstown",
@@ -1182,7 +1182,7 @@
       "Y": -1
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Callum's Keep",
@@ -1395,7 +1395,7 @@
       "Y": -1
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Bewailing Fort",
@@ -1640,7 +1640,7 @@
       "Y": -3
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Fallen Crown",
@@ -1857,7 +1857,7 @@
       "Y": 0
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Abandoned Ward",
@@ -2198,7 +2198,7 @@
       "Y": 0
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Bootnap",
@@ -2531,7 +2531,7 @@
       "Y": -1
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Brackish Point",
@@ -2836,7 +2836,7 @@
       "Y": 1
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Huskhollow",
@@ -3173,7 +3173,7 @@
       "Y": 2
     },
     "isIsland": true,
-    "canOceanTravel": true,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Arcadia",
@@ -3446,7 +3446,7 @@
       "Y": 0
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [],
     "imageAsset": "War/Content/Textures/UI/HexMaps/Processed/MapFishermansRowHexFCL.0",
     "image": "assets/maps/images/FishermansRowHexFCL.png"
@@ -3461,7 +3461,7 @@
       "Y": 0
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [],
     "imageAsset": "War/Content/Textures/UI/HexMaps/Processed/FoxholeFestivalMap.0",
     "image": "assets/maps/images/FoxholeFestivalMap.png"
@@ -3476,7 +3476,7 @@
       "Y": -3
     },
     "isIsland": true,
-    "canOceanTravel": true,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Argosa",
@@ -3749,7 +3749,7 @@
       "Y": 2
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Camp Senti",
@@ -4030,7 +4030,7 @@
       "Y": 1
     },
     "isIsland": false,
-    "canOceanTravel": true,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Kuoppa",
@@ -4247,7 +4247,7 @@
       "Y": 2
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Barronswall",
@@ -4556,7 +4556,7 @@
       "Y": 0
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [],
     "imageAsset": "War/Content/Textures/UI/HexMaps/Processed/MapHomeRegionC.0",
     "image": "assets/maps/images/HomeRegionC.png"
@@ -4571,7 +4571,7 @@
       "Y": 0
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [],
     "imageAsset": "War/Content/Textures/UI/HexMaps/Processed/MapHomeRegionW.0",
     "image": "assets/maps/images/HomeRegionW.png"
@@ -4586,7 +4586,7 @@
       "Y": -3
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Fort Red",
@@ -4831,7 +4831,7 @@
       "Y": 3
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Baccae Ridge",
@@ -5048,7 +5048,7 @@
       "Y": 1
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Den of Knaves",
@@ -5293,7 +5293,7 @@
       "Y": 0
     },
     "isIsland": false,
-    "canOceanTravel": true,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Faden Point",
@@ -5486,7 +5486,7 @@
       "Y": 0
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Fort Duncan",
@@ -5823,7 +5823,7 @@
       "Y": 1
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Feirmor",
@@ -6040,7 +6040,7 @@
       "Y": -3
     },
     "isIsland": true,
-    "canOceanTravel": true,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Aetherwood",
@@ -6257,7 +6257,7 @@
       "Y": -1
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Checkpoint Bua",
@@ -6478,7 +6478,7 @@
       "Y": -1
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Borderlane",
@@ -6839,7 +6839,7 @@
       "Y": -3
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Allsight",
@@ -7024,7 +7024,7 @@
       "Y": 0
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Blackcoat Way",
@@ -7273,7 +7273,7 @@
       "Y": 3
     },
     "isIsland": true,
-    "canOceanTravel": true,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Fort Fogwood",
@@ -7546,7 +7546,7 @@
       "Y": 2
     },
     "isIsland": false,
-    "canOceanTravel": true,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Ilmari Bridge",
@@ -7703,7 +7703,7 @@
       "Y": 0
     },
     "isIsland": false,
-    "canOceanTravel": true,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Beholder's Span",
@@ -7896,7 +7896,7 @@
       "Y": 3
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Arise",
@@ -8109,7 +8109,7 @@
       "Y": 2
     },
     "isIsland": false,
-    "canOceanTravel": true,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Dryfeld",
@@ -8326,7 +8326,7 @@
       "Y": 1
     },
     "isIsland": false,
-    "canOceanTravel": true,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Camp Surista",
@@ -8483,7 +8483,7 @@
       "Y": -2
     },
     "isIsland": false,
-    "canOceanTravel": true,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Aegocerus Fortress",
@@ -8672,7 +8672,7 @@
       "Y": -2
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Brodytown",
@@ -9005,7 +9005,7 @@
       "Y": 0
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Breakwater",
@@ -9222,7 +9222,7 @@
       "Y": 3
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Camp Upsilon",
@@ -9467,7 +9467,7 @@
       "Y": 2
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Barronhome",
@@ -9684,7 +9684,7 @@
       "Y": -1
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [],
     "imageAsset": "War/Content/Textures/UI/MapHeartlands.0",
     "image": "assets/maps/images/Sandbox.png"
@@ -9699,7 +9699,7 @@
       "Y": 1
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Firstmarch",
@@ -10004,7 +10004,7 @@
       "Y": -1
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [],
     "imageAsset": "/Game/Editor/MapShootingRange"
   },
@@ -10018,7 +10018,7 @@
       "Y": -2
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Fort Blather",
@@ -10267,7 +10267,7 @@
       "Y": 3
     },
     "isIsland": true,
-    "canOceanTravel": true,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Acies Overlook",
@@ -10544,7 +10544,7 @@
       "Y": -2
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Breaker Town",
@@ -10821,7 +10821,7 @@
       "Y": 0
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Buckler Sound",
@@ -11098,7 +11098,7 @@
       "Y": -2
     },
     "isIsland": true,
-    "canOceanTravel": true,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Blackwatch",
@@ -11371,7 +11371,7 @@
       "Y": 1
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Bloody Palm Fort",
@@ -11556,7 +11556,7 @@
       "Y": -2
     },
     "isIsland": false,
-    "canOceanTravel": true,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Fort Barley",
@@ -11773,7 +11773,7 @@
       "Y": -1
     },
     "isIsland": false,
-    "canOceanTravel": true,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Azmar",
@@ -11990,7 +11990,7 @@
       "Y": 1
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Amethyst",
@@ -12323,7 +12323,7 @@
       "Y": -2
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Blackthroat",
@@ -12572,7 +12572,7 @@
       "Y": -2
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Crow's Nest",
@@ -12849,7 +12849,7 @@
       "Y": 2
     },
     "isIsland": false,
-    "canOceanTravel": false,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Holdfast",
@@ -13154,7 +13154,7 @@
       "Y": -1
     },
     "isIsland": false,
-    "canOceanTravel": true,
+    "canOceanTravel": null,
     "regions": [
       {
         "name": "Adripio",

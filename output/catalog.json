@@ -2889,7 +2889,7 @@
       "MaxHealth": 20000,
       "ResourceAmounts": {
         "Resource": {
-          "CodeName": "concrete",
+          "CodeName": "Concrete",
           "Quantity": 125
         },
         "OtherResources": []
@@ -3724,13 +3724,13 @@
   {
     "ObjectPath": "War/Content/Blueprints/Vehicles/ArmoredCar/BPArmoredCar2LargeW",
     "CodeName": "ArmoredCar2LargeW",
-    "ChassisName": "Armoured Car",
     "DisplayName": "O’Brien V.101 Freeman",
-    "Description": "This early O’Brien variant, the V.101 Freeman is fitted with a 360 degree ballistics cannon turret at the expense of top speed.",
+    "Description": "This early O’Brien variant, the V.101 Freeman is fitted with a bulky 360 degree turret at the expense of top speed.",
     "TechID": "ETechID::UnlockArmoredCarOffensive",
     "Icon": "War/Content/Textures/UI/VehicleIcons/ArmoredCarOffensiveWVehicleIcon.0",
     "VehicleBuildType": "EVehicleBuildType::VehicleFacility",
     "FactionVariant": "EFactionId::Wardens",
+    "ChassisName": "Armoured Car",
     "VehicleProfileType": "EVehicleProfileType::WheeledArmoured",
     "VehicleMovementProfileType": "EVehicleMovementProfileType::ArmoredCar",
     "ArmourType": "EArmourType::Tier1Tank",
@@ -3788,13 +3788,13 @@
   {
     "ObjectPath": "War/Content/Blueprints/Vehicles/ArmoredCar/BPArmoredCar2MultiW",
     "CodeName": "ArmoredCar2MultiW",
-    "ChassisName": "Armoured Rocket Platform",
     "DisplayName": "O’Brien v.200 Squire",
     "Description": "The second full iteration of Conor O’Brien’s storied Armoured Car designs, the Squire serves as a reinforced rocket platform. The squire—designed to play a support role for larger assault operations with its rocket battery platform—is easy to reposition and provides operators and nearby infantry with more protection than might be afforded by a standard utility vehicle.",
     "TechID": "ETechID::UnlockArmoredCar2Multi",
     "Icon": "War/Content/Textures/UI/VehicleIcons/ArmoredCar2MultiWIcon.0",
     "VehicleBuildType": "EVehicleBuildType::VehicleFacility",
     "FactionVariant": "EFactionId::Wardens",
+    "ChassisName": "Armoured Car",
     "VehicleProfileType": "EVehicleProfileType::WheeledArmoured",
     "VehicleMovementProfileType": "EVehicleMovementProfileType::ArmoredCar",
     "ArmourType": "EArmourType::Tier1Tank",
@@ -3856,12 +3856,12 @@
   {
     "ObjectPath": "War/Content/Blueprints/Vehicles/ArmoredCar/BPArmoredCar2TwinW",
     "CodeName": "ArmoredCar2TwinW",
-    "ChassisName": "Armoured Car",
     "DisplayName": "O’Brien V.190 Knave",
     "Description": "One of Conor O’Brien’s best traits was his ability to modernize and make use of older technology in his designs. The V.190 Knave is the perfect example of this philosophy. Fitted with a modified, outdated twin-grenade launcher turret, the Knave is a surprising combination of speed and subterfuge that quickly routs the enemy, leaving them befuddled.",
     "TechID": "ETechID::UnlockArmoredCarTwin",
     "Icon": "War/Content/Textures/UI/VehicleIcons/ArmoredCarTwinWIcon.0",
     "FactionVariant": "EFactionId::Wardens",
+    "ChassisName": "Armoured Car",
     "VehicleProfileType": "EVehicleProfileType::WheeledArmoured",
     "VehicleMovementProfileType": "EVehicleMovementProfileType::ArmoredCar",
     "ArmourType": "EArmourType::Tier1Tank",
@@ -3920,13 +3920,13 @@
   {
     "ObjectPath": "War/Content/Blueprints/Vehicles/ArmoredCar/BPArmoredCarATW",
     "CodeName": "ArmoredCarATW",
-    "ChassisName": "Armoured Car",
     "DisplayName": "O’Brien V.113 Gravekeeper",
     "Description": "A slight variation of the V.110, the Gravekeeper comes fitted with an embedded Bonesaw launcher, transforming the humble armoured car into an effective indirect anti-armour vehicle.",
     "TechID": "ETechID::UnlockFacilityTier2",
     "Icon": "War/Content/Textures/UI/VehicleIcons/ArmoredCarATWVehicleIcon.0",
     "VehicleBuildType": "EVehicleBuildType::VehicleFacility",
     "FactionVariant": "EFactionId::Wardens",
+    "ChassisName": "Armoured Car",
     "VehicleProfileType": "EVehicleProfileType::WheeledArmoured",
     "VehicleMovementProfileType": "EVehicleMovementProfileType::ArmoredCar",
     "ArmourType": "EArmourType::Tier1Tank",
@@ -3984,9 +3984,9 @@
   {
     "ObjectPath": "War/Content/Blueprints/Vehicles/ArmoredCar/BPArmoredCarC",
     "CodeName": "ArmoredCarC",
-    "ChassisName": "Armoured Car",
     "DisplayName": "T3 “Xiphos”",
     "Description": "Colonial Armoured Cars are quick, well-rounded urban assault platforms. These anti-infantry vehicles are equipped with twin-barrelled machineguns.",
+    "ChassisName": "Armoured Car",
     "FactionVariant": "EFactionId::Colonials",
     "TechID": "ETechID::UnlockArmoredCar",
     "Icon": "War/Content/Textures/UI/VehicleIcons/ArmoredCarVehicleIcon.0",
@@ -4043,7 +4043,6 @@
   {
     "ObjectPath": "War/Content/Blueprints/Vehicles/ArmoredCar/BPArmoredCarFlameW",
     "CodeName": "ArmoredCarFlameW",
-    "ChassisName": "Armoured Car",
     "DisplayName": "O’Brien V.130 Wild Jack",
     "Description": "While the Noble Firebrand Mk. XVII is a deadly flamethrower tank, a more efficient means of employing flame weapons was needed. Enter the Wild Jack. Named for the fiery idols made by children for Dead Harvest, the Wild Jack is a variation of the Highlander.",
     "TechID": "ETechID::UnlockFacilityTier2",
@@ -4051,6 +4050,7 @@
     "VehicleMovementProfileType": "EVehicleMovementProfileType::FulltrackLight",
     "VehicleBuildType": "EVehicleBuildType::VehicleFacility",
     "FactionVariant": "EFactionId::Wardens",
+    "ChassisName": "Armoured Car",
     "VehicleProfileType": "EVehicleProfileType::WheeledArmoured",
     "ArmourType": "EArmourType::Tier1Tank",
     "ShippableInfo": {
@@ -4107,7 +4107,6 @@
   {
     "ObjectPath": "War/Content/Blueprints/Vehicles/ArmoredCar/BPArmoredCarMobilityW",
     "CodeName": "ArmoredCarMobilityW",
-    "ChassisName": "Armoured Car",
     "DisplayName": "O’Brien V.121 Highlander",
     "Description": "Fitted with all-terrain treads, the Highlander brings significant all-terrain mobility and performs especially well in snowy and mountainous environments. ",
     "TechID": "ETechID::None",
@@ -4115,6 +4114,7 @@
     "VehicleMovementProfileType": "EVehicleMovementProfileType::FulltrackLight",
     "VehicleBuildType": "EVehicleBuildType::VehicleFacility",
     "FactionVariant": "EFactionId::Wardens",
+    "ChassisName": "Armoured Car",
     "VehicleProfileType": "EVehicleProfileType::WheeledArmoured",
     "ArmourType": "EArmourType::Tier1Tank",
     "ShippableInfo": {
@@ -4171,12 +4171,12 @@
   {
     "ObjectPath": "War/Content/Blueprints/Vehicles/ArmoredCar/BPArmoredCarOffensiveC",
     "CodeName": "ArmoredCarOffensiveC",
-    "ChassisName": "Armoured Car",
     "DisplayName": "T5 “Percutio”",
     "Description": "This “Xiphos” variant is fitted with a high-powered anti-tank turret in place of the twin machine gun platform.",
     "TechID": "ETechID::UnlockArmoredCarOffensive",
     "Icon": "War/Content/Textures/UI/VehicleIcons/ArmoredCarOffensiveCVehicleIcon.0",
     "VehicleBuildType": "EVehicleBuildType::VehicleFacility",
+    "ChassisName": "Armoured Car",
     "FactionVariant": "EFactionId::Colonials",
     "VehicleProfileType": "EVehicleProfileType::WheeledArmoured",
     "VehicleMovementProfileType": "EVehicleMovementProfileType::ArmoredCar",
@@ -4235,12 +4235,12 @@
   {
     "ObjectPath": "War/Content/Blueprints/Vehicles/ArmoredCar/BPArmoredCarTwinC",
     "CodeName": "ArmoredCarTwinC",
-    "ChassisName": "Armoured Car",
     "DisplayName": "T8 “Gemini”",
     "Description": "Fitted with twin RPG launchers, the T8 employs hit-and-run assaults against enemy structures and emplacements.",
     "TechID": "ETechID::UnlockArmoredCarTwin",
     "Icon": "War/Content/Textures/UI/VehicleIcons/ArmoredCarTwinCItemIcon.0",
     "VehicleBuildType": "EVehicleBuildType::VehicleFacility",
+    "ChassisName": "Armoured Car",
     "FactionVariant": "EFactionId::Colonials",
     "VehicleProfileType": "EVehicleProfileType::WheeledArmoured",
     "VehicleMovementProfileType": "EVehicleMovementProfileType::ArmoredCar",
@@ -4299,11 +4299,11 @@
   {
     "ObjectPath": "War/Content/Blueprints/Vehicles/ArmoredCar/BPArmoredCarW",
     "CodeName": "ArmoredCarW",
-    "ChassisName": "Armoured Car",
     "DisplayName": "O’Brien V.110",
     "Description": "Warden Armoured Cars are quick, well-rounded urban assault platforms. These anti-infantry vehicles are equipped with twin-barrelled machineguns.",
     "FactionVariant": "EFactionId::Wardens",
     "Icon": "War/Content/Textures/UI/VehicleIcons/ArmoredCarWarVehicleIcon.0",
+    "ChassisName": "Armoured Car",
     "TechID": "ETechID::UnlockArmoredCar",
     "VehicleProfileType": "EVehicleProfileType::WheeledArmoured",
     "VehicleMovementProfileType": "EVehicleMovementProfileType::ArmoredCar",
@@ -4757,7 +4757,7 @@
     "CodeName": "AssaultRifleAmmo",
     "ChassisName": "Assault Rifle Ammo",
     "DisplayName": "7.92mm",
-    "Description": "Standard ammunition for Storm Rifles and Armoured Cars.",
+    "Description": "Standard ammunition for Assault Rifles and Armoured Cars.",
     "Encumbrance": 25,
     "ItemCategory": "EItemCategory::SmallArms",
     "ItemProfileType": "EItemProfileType::LightAmmo",
@@ -6255,7 +6255,7 @@
     "CodeName": "Components",
     "ChassisName": "Raw Material",
     "DisplayName": "Components",
-    "Description": "Components that can be salvaged into Refined Materials at a Refinery",
+    "Description": "Components that can be recycled into Refined Materials at a Refinery.",
     "Encumbrance": 12,
     "ItemCategory": "EItemCategory::Supplies",
     "ItemProfileType": "EItemProfileType::RawResource",
@@ -6451,7 +6451,7 @@
     "CodeName": "ConcreteMixer",
     "ChassisName": "Shippable Concrete Mixer",
     "DisplayName": "Concrete Mixer",
-    "Description": "A portable device that mixes various materials to form Concrete, which are used to build heavily fortified structures.",
+    "Description": "A portable device that mixes various materials to form Concrete, which are used to build heavily fortified structures, or produces Gravel to be used in Facility construction.",
     "ProfileType": "EStructureProfileType::Shippable",
     "TechID": "ETechID::UnlockConcreteMixer",
     "Icon": "War/Content/Textures/UI/StructureIcons/ConcreteMixerIcon.0",
@@ -9466,7 +9466,7 @@
     "CodeName": "Diesel",
     "ChassisName": "Refined Material",
     "DisplayName": "Diesel",
-    "Description": "Common fuel used to power all vehicles and resource mines.",
+    "Description": "Common fuel used to power vehicles and resource mines.",
     "Encumbrance": 290,
     "EquipmentSlot": "EEquipmentSlot::Tertiary",
     "ItemCategory": "EItemCategory::Supplies",
@@ -9770,6 +9770,112 @@
     }
   },
   {
+    "ObjectPath": "War/Content/Blueprints/Structures/Emplacements/BPEmplacedAAC",
+    "CodeName": "EmplacedAAC",
+    "ChassisName": "Emplaced Anti-Air Cannon",
+    "DisplayName": "DAE 5b “Zeal”",
+    "Description": "A sturdy, stationary cannon for bombarding high-flying enemy aircraft with explosive shrapnel shells. The DAE 5b anti-aircraft emplacement has become infamous for walls of black smoke its payload leaves behind.",
+    "FactionVariant": "EFactionId::Colonials",
+    "TechID": "ETechID::UnlockEmplacedAA",
+    "Icon": "War/Content/Textures/UI/VehicleIcons/EmplacedAircraftCIcon.0",
+    "ShippableInfo": {
+      "Type": "EShippableType::Normal"
+    },
+    "BuildLocationType": "EBuildLocationType::ConstructionYard",
+    "MaxHealth": 1250,
+    "bIsStockpilable": true,
+    "StructureDynamicData": {
+      "MaxHealth": 1250,
+      "ResourceAmounts": {
+        "Resource": {
+          "CodeName": "Wood",
+          "Quantity": 175
+        },
+        "OtherResources": []
+      },
+      "AltResourceAmounts": {
+        "Resource": {
+          "CodeName": "FacilityMaterials2",
+          "Quantity": 30
+        },
+        "OtherResources": [
+          {
+            "CodeName": "FacilityMaterials4",
+            "Quantity": 10
+          },
+          {
+            "CodeName": "FacilityMaterials7",
+            "Quantity": 20
+          }
+        ]
+      },
+      "DecayStartHours": 48.0,
+      "DecayDurationHours": 24.0,
+      "RepairCost": 100,
+      "StructuralIntegrity": 1.0,
+      "StoredItemCapacity": 1,
+      "RamDamageReceivedFlags": 0,
+      "bCanBeHarvested": false,
+      "IsVaultable": false,
+      "bIsDamagedWhileDrivingOver": false,
+      "ObjectPath": "War/Content/Blueprints/Data/BPStructureDynamicData"
+    },
+    "iconFile": "assets/icons/structures/EmplacedAAC.png"
+  },
+  {
+    "ObjectPath": "War/Content/Blueprints/Structures/Emplacements/BPEmplacedAAW",
+    "CodeName": "EmplacedAAW",
+    "ChassisName": "Emplaced Anti-Aircraft Cannon",
+    "DisplayName": "Leary AA-70 Bolas",
+    "Description": "A late entry into the Leary arsenal, the AA-70 Bolas was a direct response to a sudden uptick in Colonial aerial aggression. This emplaced cannon excels equally at both slowing and bringing down enemy aircraft.",
+    "FactionVariant": "EFactionId::Wardens",
+    "TechID": "ETechID::UnlockEmplacedAA",
+    "Icon": "War/Content/Textures/UI/VehicleIcons/EmplacedAircraftWIcon.0",
+    "ShippableInfo": {
+      "Type": "EShippableType::Normal"
+    },
+    "BuildLocationType": "EBuildLocationType::ConstructionYard",
+    "MaxHealth": 1250,
+    "bIsStockpilable": true,
+    "StructureDynamicData": {
+      "MaxHealth": 1250,
+      "ResourceAmounts": {
+        "Resource": {
+          "CodeName": "Wood",
+          "Quantity": 175
+        },
+        "OtherResources": []
+      },
+      "AltResourceAmounts": {
+        "Resource": {
+          "CodeName": "FacilityMaterials2",
+          "Quantity": 30
+        },
+        "OtherResources": [
+          {
+            "CodeName": "FacilityMaterials4",
+            "Quantity": 10
+          },
+          {
+            "CodeName": "FacilityMaterials7",
+            "Quantity": 20
+          }
+        ]
+      },
+      "DecayStartHours": 48.0,
+      "DecayDurationHours": 24.0,
+      "RepairCost": 100,
+      "StructuralIntegrity": 1.0,
+      "StoredItemCapacity": 1,
+      "RamDamageReceivedFlags": 0,
+      "bCanBeHarvested": false,
+      "IsVaultable": false,
+      "bIsDamagedWhileDrivingOver": false,
+      "ObjectPath": "War/Content/Blueprints/Data/BPStructureDynamicData"
+    },
+    "iconFile": "assets/icons/structures/EmplacedAAW.png"
+  },
+  {
     "ObjectPath": "War/Content/Blueprints/Structures/Emplacements/BPEmplacedATLargeW",
     "CodeName": "EmplacedATLargeW",
     "ChassisName": "Emplaced Large Anti-Tank Cannon",
@@ -9865,112 +9971,6 @@
       "ObjectPath": "War/Content/Blueprints/Data/BPStructureDynamicData"
     },
     "iconFile": "assets/icons/structures/EmplacedATW.png"
-  },
-  {
-    "ObjectPath": "War/Content/Blueprints/Structures/Emplacements/BPEmplacedAircraftC",
-    "CodeName": "EmplacedAircraftC",
-    "ChassisName": "Emplaced Anti-Air Cannon",
-    "DisplayName": "DAE 5b “Zeal”",
-    "Description": "A sturdy, stationary cannon for bombarding high-flying enemy aircraft with explosive shrapnel shells. The DAE 5b anti-aircraft emplacement has become infamous for walls of black smoke its payload leaves behind.",
-    "FactionVariant": "EFactionId::Colonials",
-    "TechID": "ETechID::UnlockEmplacedAircraft",
-    "Icon": "War/Content/Textures/UI/VehicleIcons/EmplacedAircraftCIcon.0",
-    "ShippableInfo": {
-      "Type": "EShippableType::Normal"
-    },
-    "BuildLocationType": "EBuildLocationType::ConstructionYard",
-    "MaxHealth": 1250,
-    "bIsStockpilable": true,
-    "StructureDynamicData": {
-      "MaxHealth": 1250,
-      "ResourceAmounts": {
-        "Resource": {
-          "CodeName": "Wood",
-          "Quantity": 175
-        },
-        "OtherResources": []
-      },
-      "AltResourceAmounts": {
-        "Resource": {
-          "CodeName": "FacilityMaterials2",
-          "Quantity": 30
-        },
-        "OtherResources": [
-          {
-            "CodeName": "Facilitymaterials4",
-            "Quantity": 10
-          },
-          {
-            "CodeName": "FacilityMaterials7",
-            "Quantity": 20
-          }
-        ]
-      },
-      "DecayStartHours": 48.0,
-      "DecayDurationHours": 24.0,
-      "RepairCost": 100,
-      "StructuralIntegrity": 1.0,
-      "StoredItemCapacity": 1,
-      "RamDamageReceivedFlags": 0,
-      "bCanBeHarvested": false,
-      "IsVaultable": false,
-      "bIsDamagedWhileDrivingOver": false,
-      "ObjectPath": "War/Content/Blueprints/Data/BPStructureDynamicData"
-    },
-    "iconFile": "assets/icons/structures/EmplacedAircraftC.png"
-  },
-  {
-    "ObjectPath": "War/Content/Blueprints/Structures/Emplacements/BPEmplacedAircraftW",
-    "CodeName": "EmplacedAircraftW",
-    "ChassisName": "Emplaced Anti-Aircraft Cannon",
-    "DisplayName": "Leary AA-70 Bolas",
-    "Description": "A late entry into the Leary arsenal, the AA-70 Bolas was a direct response to a sudden uptick in Colonial aerial aggression. This emplaced cannon excels equally at both slowing and bringing down enemy aircraft.",
-    "FactionVariant": "EFactionId::Wardens",
-    "TechID": "ETechID::UnlockEmplacedAircraft",
-    "Icon": "War/Content/Textures/UI/VehicleIcons/EmplacedAircraftWIcon.0",
-    "ShippableInfo": {
-      "Type": "EShippableType::Normal"
-    },
-    "BuildLocationType": "EBuildLocationType::ConstructionYard",
-    "MaxHealth": 1250,
-    "bIsStockpilable": true,
-    "StructureDynamicData": {
-      "MaxHealth": 1250,
-      "ResourceAmounts": {
-        "Resource": {
-          "CodeName": "Wood",
-          "Quantity": 175
-        },
-        "OtherResources": []
-      },
-      "AltResourceAmounts": {
-        "Resource": {
-          "CodeName": "FacilityMaterials2",
-          "Quantity": 30
-        },
-        "OtherResources": [
-          {
-            "CodeName": "Facilitymaterials4",
-            "Quantity": 10
-          },
-          {
-            "CodeName": "FacilityMaterials7",
-            "Quantity": 20
-          }
-        ]
-      },
-      "DecayStartHours": 48.0,
-      "DecayDurationHours": 24.0,
-      "RepairCost": 100,
-      "StructuralIntegrity": 1.0,
-      "StoredItemCapacity": 1,
-      "RamDamageReceivedFlags": 0,
-      "bCanBeHarvested": false,
-      "IsVaultable": false,
-      "bIsDamagedWhileDrivingOver": false,
-      "ObjectPath": "War/Content/Blueprints/Data/BPStructureDynamicData"
-    },
-    "iconFile": "assets/icons/structures/EmplacedAircraftW.png"
   },
   {
     "ObjectPath": "War/Content/Blueprints/Structures/Emplacements/BPEmplacedCannonLargeC",
@@ -10206,7 +10206,7 @@
     "CodeName": "EmplacedInfantryW",
     "ChassisName": "Emplaced Machine Gun",
     "DisplayName": "Leary Snare Trap 20",
-    "Description": "The Snare Trap is a repurposed anti-aircraft flak cannon used to fortify emplaced positions with twin anti-infantry machine guns.",
+    "Description": "The Snare Trap is a multi-purpose cannon used to fortify emplaced positions with twin machine guns capable of anti-infantry or anti-air defensive fire.",
     "FactionVariant": "EFactionId::Wardens",
     "TechID": "ETechID::UnlockEmplacedFieldMG",
     "Icon": "War/Content/Textures/UI/StructureIcons/EmplacedMGIcon.0",
@@ -12037,7 +12037,7 @@
     "CodeName": "FacilityOil1",
     "ChassisName": "Refined Material",
     "DisplayName": "Heavy Oil",
-    "Description": "A high grade fuel that's refined from Oil. Used in a variety of applications at Facilities.",
+    "Description": "A high grade fuel that's refined from Oil. Used to fuel advanced vehicles and for a variety of applications at Facilities.",
     "Encumbrance": 290,
     "EquipmentSlot": "EEquipmentSlot::Tertiary",
     "ItemCategory": "EItemCategory::Supplies",
@@ -12067,7 +12067,7 @@
     "CodeName": "FacilityOil2",
     "ChassisName": "Refined Material",
     "DisplayName": "Enriched Oil",
-    "Description": "Oil that has been purified and enriched for advanced Facilities processes.",
+    "Description": "Oil that has been enriched for advanced Facilities processes and used as fuel for advanced vehicles.",
     "Encumbrance": 290,
     "EquipmentSlot": "EEquipmentSlot::Tertiary",
     "ItemCategory": "EItemCategory::Supplies",
@@ -12171,6 +12171,46 @@
       "ObjectPath": "War/Content/Blueprints/Data/BPStructureDynamicData"
     },
     "iconFile": "assets/icons/structures/FacilityPipeOverhead.png"
+  },
+  {
+    "ObjectPath": "War/Content/Blueprints/Structures/Facilities/BPFacilityPipeTransfer",
+    "CodeName": "FacilityPipeTransfer",
+    "ChassisName": "Facility Structure",
+    "DisplayName": "Pipeline (Transfer Point)",
+    "Description": "Industrial piping that allows for automatic transport of various liquids and fuels into a network of pipes that connect to various facility structures.",
+    "TechID": "ETechID::UnlockFacilityTier2",
+    "Icon": "War/Content/Textures/UI/StructureIcons/LargeConnectorIcon.0",
+    "ArmourType": "EArmourType::Tier1Structure",
+    "BuildLocationType": "EBuildLocationType::Anywhere",
+    "MaxHealth": 350,
+    "StructureDynamicData": {
+      "MaxHealth": 350,
+      "ResourceAmounts": {
+        "Resource": {
+          "CodeName": "PipeMaterials",
+          "Quantity": 2
+        },
+        "OtherResources": []
+      },
+      "AltResourceAmounts": {
+        "Resource": {
+          "CodeName": "None",
+          "Quantity": 0
+        },
+        "OtherResources": []
+      },
+      "DecayStartHours": 24.0,
+      "DecayDurationHours": 32.0,
+      "RepairCost": 15,
+      "StructuralIntegrity": 1.0,
+      "StoredItemCapacity": 0,
+      "RamDamageReceivedFlags": 0,
+      "bCanBeHarvested": false,
+      "IsVaultable": true,
+      "bIsDamagedWhileDrivingOver": false,
+      "ObjectPath": "War/Content/Blueprints/Data/BPStructureDynamicData"
+    },
+    "iconFile": "assets/icons/structures/FacilityPipeTransfer.png"
   },
   {
     "ObjectPath": "War/Content/Blueprints/Structures/Facilities/BPFacilityPipeUnderground",
@@ -14476,7 +14516,7 @@
     "CodeName": "FlameBackpackC",
     "ChassisName": "Flamethrower Ammo",
     "DisplayName": "“Molten Wind” v.II Ammo",
-    "Description": "Ammo for “Molten Wind” v.II Flame Torch",
+    "Description": "Ammo for “Molten Wind” v.II Flame Torch.",
     "Encumbrance": 350,
     "EquipmentSlot": "EEquipmentSlot::Utility",
     "ItemCategory": "EItemCategory::Utility",
@@ -16088,6 +16128,345 @@
     "iconFile": "assets/icons/structures/FortLargeRadarPart.png"
   },
   {
+    "ObjectPath": "War/Content/Blueprints/Structures/Forts/BPFortRadarT1",
+    "CodeName": "FortRadarT1",
+    "ChassisName": "Entrenchment",
+    "DisplayName": "Radar Bunker (Tier 1)",
+    "Description": "A specialized transmitter designed to detect enemy aircraft at a distance to provide early warning to operations in the line of attack. The antenna must be oriented to scan the desired airspace.",
+    "ProfileType": "EStructureProfileType::FortRotatableUpgrade",
+    "Icon": "War/Content/Textures/UI/StructureIcons/FortRadarT1ItemIcon.0",
+    "ArmourType": "EArmourType::Tier1Structure",
+    "MaxHealth": 750,
+    "StructureDynamicData": {
+      "MaxHealth": 750,
+      "ResourceAmounts": {
+        "Resource": {
+          "CodeName": "Cloth",
+          "Quantity": 75
+        },
+        "OtherResources": []
+      },
+      "AltResourceAmounts": {
+        "Resource": {
+          "CodeName": "None",
+          "Quantity": 0
+        },
+        "OtherResources": []
+      },
+      "DecayStartHours": 30.0,
+      "DecayDurationHours": 30.0,
+      "RepairCost": 50,
+      "StructuralIntegrity": 0.9,
+      "StoredItemCapacity": 4,
+      "RamDamageReceivedFlags": 0,
+      "bCanBeHarvested": false,
+      "IsVaultable": true,
+      "bIsDamagedWhileDrivingOver": false,
+      "ObjectPath": "War/Content/Blueprints/Data/BPStructureDynamicData"
+    },
+    "iconFile": "assets/icons/structures/FortRadarT1.png"
+  },
+  {
+    "ObjectPath": "War/Content/Blueprints/Structures/Forts/BPFortRadarT1Breached",
+    "CodeName": "FortRadarT1Breached",
+    "DisplayName": "Bunker (Tier 1)",
+    "ProfileType": "EStructureProfileType::DestroyedFort",
+    "Icon": "War/Content/Textures/UI/StructureIcons/FortT2Icon.0",
+    "ArmourType": "EArmourType::Trench",
+    "MaxHealth": 1600,
+    "StructureDynamicData": {
+      "MaxHealth": 1600,
+      "ResourceAmounts": {
+        "Resource": {
+          "CodeName": "Cloth",
+          "Quantity": 75
+        },
+        "OtherResources": []
+      },
+      "AltResourceAmounts": {
+        "Resource": {
+          "CodeName": "None",
+          "Quantity": 0
+        },
+        "OtherResources": []
+      },
+      "DecayStartHours": 1.0,
+      "DecayDurationHours": 0.75,
+      "RepairCost": 75,
+      "StructuralIntegrity": 1.0,
+      "StoredItemCapacity": 0,
+      "RamDamageReceivedFlags": 0,
+      "bCanBeHarvested": false,
+      "IsVaultable": true,
+      "bIsDamagedWhileDrivingOver": false,
+      "ObjectPath": "War/Content/Blueprints/Data/BPStructureDynamicData"
+    },
+    "iconFile": "assets/icons/structures/FortRadarT1Breached.png"
+  },
+  {
+    "ObjectPath": "War/Content/Blueprints/Structures/Forts/BPFortRadarT1Destroyed",
+    "CodeName": "FortRadarT1Destroyed",
+    "DisplayName": "Bunker (Tier 1)",
+    "ProfileType": "EStructureProfileType::DestroyedFort",
+    "Icon": "War/Content/Textures/UI/StructureIcons/FortT1Icon.0",
+    "ArmourType": "EArmourType::Tier1Structure",
+    "MaxHealth": 1600,
+    "StructureDynamicData": {
+      "MaxHealth": 1600,
+      "ResourceAmounts": {
+        "Resource": {
+          "CodeName": "Cloth",
+          "Quantity": 75
+        },
+        "OtherResources": []
+      },
+      "AltResourceAmounts": {
+        "Resource": {
+          "CodeName": "None",
+          "Quantity": 0
+        },
+        "OtherResources": []
+      },
+      "DecayStartHours": 1.0,
+      "DecayDurationHours": 0.75,
+      "RepairCost": 75,
+      "StructuralIntegrity": 1.0,
+      "StoredItemCapacity": 0,
+      "RamDamageReceivedFlags": 0,
+      "bCanBeHarvested": false,
+      "IsVaultable": true,
+      "bIsDamagedWhileDrivingOver": false,
+      "ObjectPath": "War/Content/Blueprints/Data/BPStructureDynamicData"
+    },
+    "iconFile": "assets/icons/structures/FortRadarT1Destroyed.png"
+  },
+  {
+    "ObjectPath": "War/Content/Blueprints/Structures/Forts/BPFortRadarT2",
+    "CodeName": "FortRadarT2",
+    "ChassisName": "Entrenchment",
+    "DisplayName": "Radar Bunker (Tier 2)",
+    "Description": "A specialized transmitter designed to detect enemy aircraft at a distance to provide early warning to operations in the line of attack. The antenna must be oriented to scan the desired airspace.",
+    "ProfileType": "EStructureProfileType::FortRotatableUpgrade",
+    "Icon": "War/Content/Textures/UI/StructureIcons/FortRadarT2ItemIcon.0",
+    "ArmourType": "EArmourType::Tier2Structure",
+    "MaxHealth": 1600,
+    "StructureDynamicData": {
+      "MaxHealth": 1600,
+      "ResourceAmounts": {
+        "Resource": {
+          "CodeName": "Cloth",
+          "Quantity": 125
+        },
+        "OtherResources": []
+      },
+      "AltResourceAmounts": {
+        "Resource": {
+          "CodeName": "None",
+          "Quantity": 0
+        },
+        "OtherResources": []
+      },
+      "DecayStartHours": 30.0,
+      "DecayDurationHours": 30.0,
+      "RepairCost": 75,
+      "StructuralIntegrity": 0.9,
+      "StoredItemCapacity": 4,
+      "RamDamageReceivedFlags": 0,
+      "bCanBeHarvested": false,
+      "IsVaultable": true,
+      "bIsDamagedWhileDrivingOver": false,
+      "ObjectPath": "War/Content/Blueprints/Data/BPStructureDynamicData"
+    },
+    "iconFile": "assets/icons/structures/FortRadarT2.png"
+  },
+  {
+    "ObjectPath": "War/Content/Blueprints/Structures/Forts/BPFortRadarT2Breached",
+    "CodeName": "FortRadarT2Breached",
+    "DisplayName": "Bunker (Tier 2)",
+    "ProfileType": "EStructureProfileType::DestroyedFort",
+    "Icon": "War/Content/Textures/UI/StructureIcons/FortT2Icon.0",
+    "ArmourType": "EArmourType::Trench",
+    "MaxHealth": 1600,
+    "StructureDynamicData": {
+      "MaxHealth": 1600,
+      "ResourceAmounts": {
+        "Resource": {
+          "CodeName": "Cloth",
+          "Quantity": 75
+        },
+        "OtherResources": []
+      },
+      "AltResourceAmounts": {
+        "Resource": {
+          "CodeName": "None",
+          "Quantity": 0
+        },
+        "OtherResources": []
+      },
+      "DecayStartHours": 30.0,
+      "DecayDurationHours": 30.0,
+      "RepairCost": 75,
+      "StructuralIntegrity": 1.0,
+      "StoredItemCapacity": 0,
+      "RamDamageReceivedFlags": 0,
+      "bCanBeHarvested": false,
+      "IsVaultable": true,
+      "bIsDamagedWhileDrivingOver": false,
+      "ObjectPath": "War/Content/Blueprints/Data/BPStructureDynamicData"
+    },
+    "iconFile": "assets/icons/structures/FortRadarT2Breached.png"
+  },
+  {
+    "ObjectPath": "War/Content/Blueprints/Structures/Forts/BPFortRadarT2Destroyed",
+    "CodeName": "FortRadarT2Destroyed",
+    "DisplayName": "Bunker (Tier 1)",
+    "ProfileType": "EStructureProfileType::DestroyedFort",
+    "Icon": "War/Content/Textures/UI/StructureIcons/FortT1Icon.0",
+    "ArmourType": "EArmourType::Tier2Structure",
+    "MaxHealth": 1600,
+    "StructureDynamicData": {
+      "MaxHealth": 1600,
+      "ResourceAmounts": {
+        "Resource": {
+          "CodeName": "Cloth",
+          "Quantity": 75
+        },
+        "OtherResources": []
+      },
+      "AltResourceAmounts": {
+        "Resource": {
+          "CodeName": "None",
+          "Quantity": 0
+        },
+        "OtherResources": []
+      },
+      "DecayStartHours": 30.0,
+      "DecayDurationHours": 30.0,
+      "RepairCost": 75,
+      "StructuralIntegrity": 1.0,
+      "StoredItemCapacity": 0,
+      "RamDamageReceivedFlags": 0,
+      "bCanBeHarvested": false,
+      "IsVaultable": true,
+      "bIsDamagedWhileDrivingOver": false,
+      "ObjectPath": "War/Content/Blueprints/Data/BPStructureDynamicData"
+    },
+    "iconFile": "assets/icons/structures/FortRadarT2Destroyed.png"
+  },
+  {
+    "ObjectPath": "War/Content/Blueprints/Structures/Forts/BPFortRadarT3",
+    "CodeName": "FortRadarT3",
+    "ChassisName": "Entrenchment",
+    "DisplayName": "Radar Bunker (Tier 3)",
+    "Description": "A specialized transmitter designed to detect enemy aircraft at a distance to provide early warning to operations in the line of attack. The antenna must be oriented to scan the desired airspace.",
+    "ProfileType": "EStructureProfileType::FortRotatableUpgrade",
+    "Icon": "War/Content/Textures/UI/StructureIcons/FortRadarT3ItemIcon.0",
+    "ArmourType": "EArmourType::Tier3Structure",
+    "MaxHealth": 3450,
+    "StructureDynamicData": {
+      "MaxHealth": 3450,
+      "ResourceAmounts": {
+        "Resource": {
+          "CodeName": "Concrete",
+          "Quantity": 10
+        },
+        "OtherResources": []
+      },
+      "AltResourceAmounts": {
+        "Resource": {
+          "CodeName": "None",
+          "Quantity": 0
+        },
+        "OtherResources": []
+      },
+      "DecayStartHours": 75.0,
+      "DecayDurationHours": 45.0,
+      "RepairCost": 120,
+      "StructuralIntegrity": 0.9,
+      "StoredItemCapacity": 4,
+      "RamDamageReceivedFlags": 0,
+      "bCanBeHarvested": false,
+      "IsVaultable": true,
+      "bIsDamagedWhileDrivingOver": false,
+      "ObjectPath": "War/Content/Blueprints/Data/BPStructureDynamicData"
+    },
+    "iconFile": "assets/icons/structures/FortRadarT3.png"
+  },
+  {
+    "ObjectPath": "War/Content/Blueprints/Structures/Forts/BPFortRadarT3Breached",
+    "CodeName": "FortRadarT3Breached",
+    "DisplayName": "Bunker (Tier 3)",
+    "ProfileType": "EStructureProfileType::DestroyedFort",
+    "Icon": "War/Content/Textures/UI/StructureIcons/FortT3Icon.0",
+    "ArmourType": "EArmourType::Trench",
+    "MaxHealth": 2750,
+    "StructureDynamicData": {
+      "MaxHealth": 2750,
+      "ResourceAmounts": {
+        "Resource": {
+          "CodeName": "Concrete",
+          "Quantity": 15
+        },
+        "OtherResources": []
+      },
+      "AltResourceAmounts": {
+        "Resource": {
+          "CodeName": "None",
+          "Quantity": 0
+        },
+        "OtherResources": []
+      },
+      "DecayStartHours": 75.00001,
+      "DecayDurationHours": 45.454544,
+      "RepairCost": 120,
+      "StructuralIntegrity": 1.0,
+      "StoredItemCapacity": 0,
+      "RamDamageReceivedFlags": 0,
+      "bCanBeHarvested": false,
+      "IsVaultable": true,
+      "bIsDamagedWhileDrivingOver": false,
+      "ObjectPath": "War/Content/Blueprints/Data/BPStructureDynamicData"
+    },
+    "iconFile": "assets/icons/structures/FortRadarT3Breached.png"
+  },
+  {
+    "ObjectPath": "War/Content/Blueprints/Structures/Forts/BPFortRadarT3Destroyed",
+    "CodeName": "FortRadarT3Destroyed",
+    "DisplayName": "Bunker (Tier 3)",
+    "ProfileType": "EStructureProfileType::DestroyedFort",
+    "Icon": "War/Content/Textures/UI/StructureIcons/FortT3Icon.0",
+    "ArmourType": "EArmourType::Tier3Structure",
+    "MaxHealth": 2750,
+    "StructureDynamicData": {
+      "MaxHealth": 2750,
+      "ResourceAmounts": {
+        "Resource": {
+          "CodeName": "Concrete",
+          "Quantity": 15
+        },
+        "OtherResources": []
+      },
+      "AltResourceAmounts": {
+        "Resource": {
+          "CodeName": "None",
+          "Quantity": 0
+        },
+        "OtherResources": []
+      },
+      "DecayStartHours": 75.00001,
+      "DecayDurationHours": 45.454544,
+      "RepairCost": 120,
+      "StructuralIntegrity": 1.0,
+      "StoredItemCapacity": 0,
+      "RamDamageReceivedFlags": 0,
+      "bCanBeHarvested": false,
+      "IsVaultable": true,
+      "bIsDamagedWhileDrivingOver": false,
+      "ObjectPath": "War/Content/Blueprints/Data/BPStructureDynamicData"
+    },
+    "iconFile": "assets/icons/structures/FortRadarT3Destroyed.png"
+  },
+  {
     "ObjectPath": "War/Content/Blueprints/Structures/Forts/BPFortRampT1",
     "CodeName": "FortRampT1",
     "ChassisName": "Entrenchment",
@@ -17303,7 +17682,7 @@
     "CodeName": "GasMask",
     "ChassisName": "Field Gear",
     "DisplayName": "Gas Mask",
-    "Description": "Protects against poison gas",
+    "Description": "Protects against poison gas at the cost of reducing stamina recovery. Gas Mask Filters are required for protection.",
     "EquipmentSlot": "EEquipmentSlot::Head",
     "ItemCategory": "EItemCategory::Utility",
     "ItemProfileType": "EItemProfileType::Accessory",
@@ -17626,17 +18005,17 @@
       "CostPerCrate": [
         {
           "ItemCodeName": "Cloth",
-          "Quantity": 50
+          "Quantity": 100
         },
         {
           "ItemCodeName": "Wood",
-          "Quantity": 15
+          "Quantity": 35
         }
       ],
       "QuantityPerCrate": 5,
-      "CrateProductionTime": 100.0,
+      "CrateProductionTime": 50.0,
       "SingleRetrieveTime": 10.0,
-      "CrateRetrieveTime": 20.0,
+      "CrateRetrieveTime": 16.0,
       "ObjectPath": "War/Content/Blueprints/Data/BPItemDynamicData"
     },
     "iconFile": "assets/icons/items/GrenadeLauncherC.png"
@@ -18273,7 +18652,7 @@
     "CodeName": "HalfTrackDefensiveC",
     "ChassisName": "Half-Track",
     "DisplayName": "HH-b “Hoplite”",
-    "Description": "With reinforced armour at the expense of speed, the \"Hoplite\" is a formidable force in the heat of combat.",
+    "Description": "With reinforced armour and towing capability at the expense of speed, the \"Hoplite\" is a formidable force in the heat of combat.",
     "TechID": "ETechID::UnlockFacilityTier2",
     "Icon": "War/Content/Textures/UI/VehicleIcons/HalfTrackColHeavyArmorVehicleIcon.0",
     "VehicleBuildType": "EVehicleBuildType::VehicleFacility",
@@ -18714,7 +19093,7 @@
     "ObjectPath": "War/Content/Blueprints/Vehicles/HeavyTruck/BPHeavyTruckW",
     "CodeName": "HeavyTruckW",
     "DisplayName": "Cnute Cliffwrest",
-    "Description": "This heavy-duty service vehicle has reinforced tires originally designed to haul large resource caches and heavy weapons along the craggy cliffs of Sorovia.",
+    "Description": "This heavy-duty service vehicle has reinforced tires originally designed to tow large resource caches and heavy weapons along the craggy cliffs of Sorovia.",
     "TechID": "ETechID::UnlockFacilityTier2",
     "Icon": "War/Content/Textures/UI/VehicleIcons/HeavyTruckWItemIcon_copy.0",
     "FuelTank": 150.0,
@@ -19085,7 +19464,7 @@
     "CodeName": "InfantryMine",
     "ChassisName": "Explosive Charge",
     "DisplayName": "Crow’s Foot Mine",
-    "Description": "Anti-infantry mine that deliver a fatal payload to unsuspecting soldiers. ",
+    "Description": "Anti-infantry mine that delivers a fatal payload to unsuspecting soldiers. ",
     "Encumbrance": 40,
     "EquipmentSlot": "EEquipmentSlot::Large",
     "ItemCategory": "EItemCategory::Utility",
@@ -20663,6 +21042,68 @@
       "ObjectPath": "War/Content/Blueprints/Data/BPVehicleDynamicData"
     },
     "iconFile": "assets/icons/vehicles/LargeShipDestroyerW.png"
+  },
+  {
+    "ObjectPath": "War/Content/Blueprints/Vehicles/LargeShips/LargeShipLiquidShip/BPLargeShipLiquidShip",
+    "CodeName": "LargeShipLiquidShip",
+    "ChassisName": "Large Ship",
+    "DisplayName": "Tümmler by VAC",
+    "Description": "The Venchin Auto Corporation’s first foray into large overseas shipping vessels. The Tümmler is uniquely engineered to store, transfer, and safely transport large quantities of liquid from one continent to another or even directly to off-shore operations.",
+    "TechID": "ETechID::UnlockLargeShipLiquid",
+    "Icon": "War/Content/Textures/UI/VehicleIcons/LargeShipLiquidShipIcon.0",
+    "VehicleProfileType": "EVehicleProfileType::LargeCombatShip",
+    "VehicleMovementProfileType": "EVehicleMovementProfileType::Truck",
+    "ArmourType": "EArmourType::Tier1LargeShip",
+    "ShippableInfo": {
+      "MaxSupportedSize": "EShippableType::Large"
+    },
+    "FuelTank": 1500.0,
+    "bIsStockpilable": false,
+    "VehicleDynamicData": {
+      "ResourceAmounts": {
+        "Resource": {
+          "CodeName": "Cloth",
+          "Quantity": 150
+        },
+        "OtherResources": []
+      },
+      "AltResourceAmounts": {
+        "Resource": {
+          "CodeName": "ShipPart1",
+          "Quantity": 8
+        },
+        "OtherResources": [
+          {
+            "CodeName": "ShipPart2",
+            "Quantity": 15
+          }
+        ]
+      },
+      "MaxHealth": 55000,
+      "MinorDamagePercent": 0.5,
+      "MajorDamagePercent": 0.75,
+      "RepairCost": 500,
+      "ResourcesPerBuildCycle": 1,
+      "ItemHolderCapacity": 15,
+      "FuelCapacity": 1500.0,
+      "FuelConsumptionPerSecond": 0.25,
+      "SwimmingFuelConsumptionModifier": 1.0,
+      "DefaultSurfaceMovementRate": 0.7,
+      "OffroadSnowPenalty": 1.0,
+      "ReverseSpeedModifier": 0.7,
+      "RotationRate": 0.045,
+      "RotationSpeedCuttoff": 0.0,
+      "SpeedSqrThreshold": 500.0,
+      "EngineForce": 0.0,
+      "MassOverride": 1600000.0,
+      "TankArmour": 55000,
+      "MinTankArmourPercent": 0.5,
+      "TankArmourMinPenetrationChance": 0.1,
+      "VehicleSubsystemDisableChances": 0.0,
+      "bHasTierUpgrades": false,
+      "ObjectPath": "War/Content/Blueprints/Data/BPVehicleDynamicData"
+    },
+    "iconFile": "assets/icons/vehicles/LargeShipLiquidShip.png"
   },
   {
     "ObjectPath": "War/Content/Blueprints/Vehicles/LargeShips/ResourceShip/BPLargeShipResourceShip",
@@ -23468,7 +23909,7 @@
     "CodeName": "MediumTank2IndirectW",
     "ChassisName": "Cruiser Tank",
     "DisplayName": "Gallagher Thornfall Mk. VI",
-    "Description": "Armed with a rack of Bonesaw mortar launchers, the Thornfall is designed to launch an indirect mechanized assault on enemy armour. This unique vehicle supports an allied assault and cannot withstand large amounts of punishment.",
+    "Description": "Armed with a rack of Bonesaw mortar launchers, the Thornfall is designed to launch an indirect assault on enemy armour. This unique vehicle supports an allied assault and cannot withstand large amounts of punishment.",
     "TechID": "ETechID::UnlockFacilityTier3",
     "Icon": "War/Content/Textures/UI/VehicleIcons/MediumTank2IndirectWIcon.0",
     "VehicleMovementProfileType": "EVehicleMovementProfileType::FulltrackLightTanks",
@@ -23937,7 +24378,7 @@
     "ObjectPath": "War/Content/Blueprints/Vehicles/MediumTank/BPMediumTankC",
     "CodeName": "MediumTankC",
     "DisplayName": "85K-b “Falchion”",
-    "Description": "Designed for mass-production in Kraunia, this assault tank features a modular turret system for maximum versatility. The “Falchion” class features a powerful if understated, 40mm cannon.",
+    "Description": "Designed for mass-production in Kraunia, this assault tank features a modular turret system for maximum versatility. The “Falchion” class features a powerful, if understated, 40mm cannon.",
     "FuelTank": 325.0,
     "ChassisName": "Assault Tank",
     "FactionVariant": "EFactionId::Colonials",
@@ -24139,7 +24580,7 @@
     "ObjectPath": "War/Content/Blueprints/Vehicles/MediumTank/BPMediumTankSiegeW",
     "CodeName": "MediumTankSiegeW",
     "DisplayName": "Silverhand Chieftain - Mk. VI",
-    "Description": "The Chieftan assault tank is fitted with asymmetrical armaments, including a 250mm mortar cannon and a twin-barrelled 12.7mm turret.",
+    "Description": "The Chieftain assault tank is fitted with asymmetrical armaments, including a 250mm mortar cannon and a twin-barrelled 12.7mm turret.",
     "TechID": "ETechID::UnlockFacilityTier2",
     "Icon": "War/Content/Textures/UI/VehicleIcons/MediumTankSiegeWVehicleIcon.0",
     "FuelTank": 325.0,
@@ -24267,7 +24708,7 @@
     "CodeName": "Metal",
     "ChassisName": "Raw Material",
     "DisplayName": "Salvage",
-    "Description": "Salvage that can be recycled into other resources at a Refinery",
+    "Description": "Salvage that can be recycled into other resources at a Refinery.",
     "Encumbrance": 3,
     "ItemCategory": "EItemCategory::Supplies",
     "ItemProfileType": "EItemProfileType::RawResource",
@@ -25465,7 +25906,7 @@
     "CodeName": "ObservationBunkerT3",
     "ChassisName": "Entrenchment",
     "DisplayName": "Observation Bunker (Tier 3)",
-    "Description": "A radio bunker that provides intel to friendly units about the surrounding area. Built from solid concrete, this reliable structure can push its effective range beyond lesser fortified radio structures, detects aircraft within range, and is equipped with binoculars that give occupants a greater field of view.",
+    "Description": "A radio bunker that provides intel to friendly units about the surrounding area. Built from solid concrete, this reliable structure can push its effective range beyond lesser fortified radio structures and is equipped with binoculars that give occupants a greater field of view.",
     "ProfileType": "EStructureProfileType::FortRotatableUpgrade",
     "Icon": "War/Content/Textures/UI/StructureIcons/ObservationBunkerT3ItemIcon.0",
     "ArmourType": "EArmourType::Tier3Structure",
@@ -26778,6 +27219,46 @@
     "iconFile": "assets/icons/structures/RailTrackSplineFoundation.png"
   },
   {
+    "ObjectPath": "War/Content/Blueprints/Structures/Rail/BPRailTrackSplineTown",
+    "CodeName": "RailTrackSplineTown",
+    "DisplayName": "Railway Track (Town)",
+    "Description": "A segment of railway for train cars. Tracks can attach to or fork from existing railways to form complex networks. This type of railway can only be built on Town Stone.",
+    "Icon": "War/Content/Textures/UI/StructureIcons/TownRailTrackIcon.0",
+    "ChassisName": "Facility Railway Track",
+    "TechID": "ETechID::UnlockFacilityTier2",
+    "ArmourType": "EArmourType::Tier3BStructure",
+    "BuildLocationType": "EBuildLocationType::Anywhere",
+    "MaxHealth": 500,
+    "StructureDynamicData": {
+      "MaxHealth": 500,
+      "ResourceAmounts": {
+        "Resource": {
+          "CodeName": "FacilityMaterials2",
+          "Quantity": 5
+        },
+        "OtherResources": []
+      },
+      "AltResourceAmounts": {
+        "Resource": {
+          "CodeName": "None",
+          "Quantity": 0
+        },
+        "OtherResources": []
+      },
+      "DecayStartHours": 36.0,
+      "DecayDurationHours": 24.0,
+      "RepairCost": 50,
+      "StructuralIntegrity": 1.0,
+      "StoredItemCapacity": 0,
+      "RamDamageReceivedFlags": 0,
+      "bCanBeHarvested": false,
+      "IsVaultable": true,
+      "bIsDamagedWhileDrivingOver": false,
+      "ObjectPath": "War/Content/Blueprints/Data/BPStructureDynamicData"
+    },
+    "iconFile": "assets/icons/structures/RailTrackSplineTown.png"
+  },
+  {
     "ObjectPath": "War/Content/Blueprints/ItemPickups/Uniforms/BPRainUniformCPickup",
     "CodeName": "RainUniformC",
     "ChassisName": "Colonial Rain Uniform",
@@ -26811,7 +27292,7 @@
     "CodeName": "RareMaterials",
     "ChassisName": "Refined Material",
     "DisplayName": "Rare Materials",
-    "Description": "Used for building advanced vehicles.",
+    "Description": "Resource used for the production of the most advanced weapons of war.",
     "Encumbrance": 30,
     "EquipmentSlot": "EEquipmentSlot::Large",
     "ItemCategory": "EItemCategory::Supplies",
@@ -31382,7 +31863,7 @@
     "CodeName": "SniperRifleC",
     "ChassisName": "Sniper Rifle",
     "DisplayName": "KRR3-792 Auger",
-    "Description": "A Kraunian rifle modified for long-range engagements. It doesn’t have the range or stopping power of other marksman rifles but more than makes up for it with unmatched reliability in a range of environments and a superior effective rate of fire.",
+    "Description": "A Kraunian rifle modified for long-range engagements. It doesn’t have the range of other marksman rifles but more than makes up for it with unmatched reliability in a range of environments and a superior effective rate of fire.",
     "Encumbrance": 125,
     "EquipmentSlot": "EEquipmentSlot::Primary",
     "ItemCategory": "EItemCategory::SmallArms",
@@ -31575,7 +32056,7 @@
     "CodeName": "SoldierUniformC",
     "ChassisName": "Colonial Soldier Uniform",
     "DisplayName": "Legionary Fatigues",
-    "Description": "Standard issue infantry uniform for the Colonial Legion, designed for general frontline warfare with ballistics weapons such as rifles and machine guns.",
+    "Description": "Standard issue infantry uniform for the Colonial Legion, designed for general frontline warfare with ballistic weapons.",
     "FactionVariant": "EFactionId::Colonials",
     "Icon": "War/Content/Textures/UI/ItemIcons/Uniforms/SoldierUniformCIcon.0",
     "Encumbrance": 125,
@@ -31602,7 +32083,7 @@
     "CodeName": "SoldierUniformW",
     "ChassisName": "Warden Soldier Uniform",
     "DisplayName": "Infantry Battledress",
-    "Description": "Most common Warden infantry uniform, designed for general frontline warfare with ballistics weapons such as rifles and machine guns.",
+    "Description": "Most common Warden infantry uniform, designed for general frontline warfare with ballistic weapons.",
     "FactionVariant": "EFactionId::Wardens",
     "Icon": "War/Content/Textures/UI/ItemIcons/Uniforms/SoldierUniformWIcon.0",
     "Encumbrance": 125,
@@ -31709,7 +32190,7 @@
     "CodeName": "StorageBox",
     "ChassisName": "Utility Structure",
     "DisplayName": "Storage Box",
-    "Description": "A shared storage container that can be used to stash item.",
+    "Description": "A shared storage container that can be used to stash items.",
     "Icon": "War/Content/Textures/UI/StructureIcons/StorageItemIcon.0",
     "BuildLocationType": "EBuildLocationType::Anywhere",
     "MaxHealth": 400,
@@ -31890,7 +32371,7 @@
     "CodeName": "Sulfur",
     "ChassisName": "Raw Material",
     "DisplayName": "Sulfur",
-    "Description": "Sulfur that can be refined into Heavy Explosive Powder at a Refinery",
+    "Description": "Sulfur that can be refined into Heavy Explosive Powder at a Refinery.",
     "Encumbrance": 24,
     "ItemCategory": "EItemCategory::Supplies",
     "ItemProfileType": "EItemProfileType::RawResource",
@@ -32109,7 +32590,7 @@
     "CodeName": "SurfaceWaterMine",
     "ChassisName": "Sea Mine",
     "DisplayName": "E681-B Hullbreaker Mine",
-    "Description": "A specialized sea mine that floats near the surface, causing destructive damage to ship hulls.",
+    "Description": "A specialized sea mine that floats near the surface, Sea Mines detonate upon contact with enemy vessels.",
     "Encumbrance": 385,
     "EquipmentSlot": "EEquipmentSlot::Large",
     "ItemCategory": "EItemCategory::HeavyAmmo",
@@ -32566,7 +33047,7 @@
     "CodeName": "TanketteFlameC",
     "ChassisName": "Tankette",
     "DisplayName": "T14 “Vesta” Tankette",
-    "Description": "The first T-class tankette to utilize this sturdier frame and versatile treads, the Vesta also represents the Velian’s first foray into fire weapons. The “Vesta” boasts a light flame turret and ample storage for the additional fuel supply required.",
+    "Description": "The first T-class tankette to utilize this sturdier frame and versatile treads, the Vesta also represents the Velian’s first foray into fire weapons. The “Vesta” boasts a light hull-mounted flamethrower and ample storage for the additional fuel supply required.",
     "TechID": "ETechID::UnlockFacilityTier2",
     "Icon": "War/Content/Textures/UI/VehicleIcons/TanketteFlameCIcon.0",
     "VehicleBuildType": "EVehicleBuildType::VehicleFacility",
@@ -38225,7 +38706,7 @@
     "CodeName": "WatchTower",
     "ChassisName": "Utility Structure",
     "DisplayName": "Watch Tower",
-    "Description": "Reports nearby enemy movements to players with Radios equipped",
+    "Description": "Reports nearby enemy movements to players with Radios equipped.",
     "Icon": "War/Content/Textures/UI/StructureIcons/WatchTowerStructureIcon.0",
     "BuildLocationType": "EBuildLocationType::Anywhere",
     "MaxHealth": 350,
@@ -38353,7 +38834,7 @@
     "CodeName": "WaterMine",
     "ChassisName": "Sea Mine",
     "DisplayName": "E680-S Rudder Lock",
-    "Description": "Designed for underwater deployment, Sea Mines detonate upon contact with enemy vessels.",
+    "Description": "Designed for surface or underwater deployment, causing destructive damage to ship hulls.",
     "Encumbrance": 385,
     "EquipmentSlot": "EEquipmentSlot::Large",
     "ItemCategory": "EItemCategory::Utility",
@@ -38615,7 +39096,7 @@
     "CodeName": "Wood",
     "ChassisName": "Refined Material",
     "DisplayName": "Refined Materials",
-    "Description": "Resource used for building advanced structures and producing special items.",
+    "Description": "Resource used for building advanced structures and vehicles, and producing special items.",
     "Encumbrance": 15,
     "ItemCategory": "EItemCategory::Supplies",
     "ItemProfileType": "EItemProfileType::RefinedResource",
@@ -38722,7 +39203,7 @@
     "CodeName": "Wreckage",
     "ChassisName": "Wreckage",
     "DisplayName": "Wreckage",
-    "Description": "Destroyed equipment reclaimed from the battlefield. Can be sorted into useful resources at a Refinery (using the right click context menu)",
+    "Description": "Destroyed equipment reclaimed from the battlefield. Can be sorted into useful resources at a Refinery (using the right click context menu).",
     "Encumbrance": 10,
     "ItemCategory": "EItemCategory::Supplies",
     "ItemProfileType": "EItemProfileType::UnstackableRawResource",
