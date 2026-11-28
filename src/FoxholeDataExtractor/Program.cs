@@ -21,27 +21,43 @@ public static class Program
                 return 0;
             }
 
+            if (command == "version")
+            {
+                // Prints "<version> <update-dir>", e.g. "1.67.10.2 update-67". Used by entrypoint.sh
+                // to pick output/update-XX/. Exits 1 when the version cannot be read.
+                var detected = GameVersion.Detect(gameDir);
+                if (detected == null) { Console.Error.WriteLine("Game version not found."); return 1; }
+                Console.WriteLine($"{detected.Version} {detected.UpdateDirectory}");
+                return 0;
+            }
+
             if (command == "diff")
                 return RunDiff(args, output);
 
             if (command != "extract")
             {
-                Console.WriteLine("Usage: extract [--game-dir PATH] [--output PATH] [--config FILE] [--build-id ID] [--mods-dir PATH]");
+                Console.WriteLine("Usage: extract [--game-dir PATH] [--output PATH] [--config FILE] [--build-id ID] [--branch NAME] [--mods-dir PATH] [--no-mods]");
                 Console.WriteLine("       diff --old FILE --new FILE [--output PATH]");
                 Console.WriteLine("       info [--game-dir PATH] [--output PATH]");
+                Console.WriteLine("       version [--game-dir PATH]");
                 return command == "help" ? 0 : 2;
             }
 
             var configPath = Arg(args, "--config") ?? "./config/extraction.json";
             var config = JsonConvert.DeserializeObject<ExtractionConfig>(File.ReadAllText(configPath))
                          ?? throw new InvalidOperationException("Invalid extraction config");
+            var gameVersion = GameVersion.Detect(gameDir);
+            Console.WriteLine(gameVersion == null ? "Game version: unknown" : $"Game version: {gameVersion.Version} (Update {gameVersion.Update})");
             var provider = GameProvider.Create(gameDir);
             var result = new Extractor(provider, null, config, Path.GetFullPath(output), Path.GetFullPath(gameDir), isMod: false)
-                .Run(Arg(args, "--build-id"));
+                .Run(Arg(args, "--build-id"), gameVersion, Arg(args, "--branch") ?? "public");
 
             // Mods are intentionally independent datasets. A mod can override the same object
             // path as another mod, so merging all PAKs in one provider would lose provenance.
-            var mods = config.Mods.Enabled ? GameProvider.CreateMods(modsDir) : new List<GameProvider.MountedMod>();
+            // --no-mods: beta branches (devbranch). Mod PAKs (e.g. clean icons) target the live game
+            // and are not up to date for the next update, so they are not extracted there.
+            var modsEnabled = config.Mods.Enabled && !args.Contains("--no-mods");
+            var mods = modsEnabled ? GameProvider.CreateMods(modsDir) : new List<GameProvider.MountedMod>();
             try
             {
                 foreach (var mod in mods)
@@ -50,7 +66,7 @@ public static class Program
                     Console.WriteLine($"Extracting mod '{mod.Name}' -> {modOutput}");
                     var modConfig = CreateModConfig(config);
                     new Extractor(mod.Provider, null, modConfig, modOutput, mod.Name, isMod: true)
-                        .Run(Arg(args, "--build-id"));
+                        .Run(Arg(args, "--build-id"), gameVersion, Arg(args, "--branch") ?? "public");
                 }
             }
             finally { foreach (var mod in mods) mod.Dispose(); }

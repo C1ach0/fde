@@ -40,7 +40,7 @@ public sealed class ModsConfig
 }
 
 public sealed record CatalogDocument(DateTimeOffset GeneratedAt, string? SteamBuildId, List<JObject> Items);
-public sealed record VersionDocument(DateTimeOffset GeneratedAt, string? SteamBuildId, string GameDirectory,
+public sealed record VersionDocument(DateTimeOffset GeneratedAt, string? SteamBuildId, string? SteamBranch, string? GameVersion, int? GameUpdate, string GameDirectory,
     int ExportedPackages, int CatalogEntries, int OriginalIcons, int CleanIcons, int MissingOriginalIcons, int MissingCleanIcons);
 public sealed class IconStats
 {

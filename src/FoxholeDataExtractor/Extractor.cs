@@ -23,7 +23,7 @@ public sealed class Extractor
         _isMod = isMod;
     }
 
-    public CatalogDocument Run(string? buildId)
+    public CatalogDocument Run(string? buildId, GameVersion? gameVersion = null, string? branch = null)
     {
         Directory.CreateDirectory(_output);
         if (_config.Raw.Enabled) Directory.CreateDirectory(Path.Combine(_output, "raw"));
@@ -131,7 +131,7 @@ public sealed class Extractor
         WriteJson(Path.Combine(_output, "recipes.json"), recipes);
         if (!_isMod) WriteJson(Path.Combine(_output, "maps.json"), maps);
         WriteJson(Path.Combine(_output, "version.json"), new VersionDocument(
-            DateTimeOffset.UtcNow, buildId, _gameDirectory, exported, items.Count,
+            DateTimeOffset.UtcNow, buildId, branch, gameVersion?.Version, gameVersion?.Update, _gameDirectory, exported, items.Count,
             iconStats.Original, iconStats.Clean, iconStats.MissingOriginal, iconStats.MissingClean));
         return document;
     }

@@ -234,10 +234,60 @@ The mod itself is **not included with FDE** and must be downloaded separately fr
 
 ## Output
 
-Generated files are written to `output/`:
+Generated files are written to one folder per Foxhole update, `output/update-XX/`:
 
 ```text
 output/
+├── latest.json          # points to the most recent extraction
+├── update-67/
+│   ├── catalog.json
+│   ├── recipes.json
+│   ├── maps.json
+│   ├── version.json
+│   ├── changes.json
+│   ├── raw/
+│   └── assets/
+├── update-68/
+│   └── ...
+└── dev-69/              # devbranch (next update), only when STEAM_BETA_BRANCHES=devbranch
+    └── ...
+```
+
+The update number comes from the in-game version (for example `1.67.10.2` → `update-67`), read from
+`War/Binaries/Win64/War-Win64-Shipping.exe`. The Steam build id changes on every upload, so hotfixes of the
+same update overwrite the same folder. If the version cannot be read, the folder is named `build-<SteamBuildId>`.
+Check it with `docker compose run --rm extractor version`.
+
+`changes.json` compares the new catalog with the previous extraction, even across update folders.
+
+### Dev branch (next update)
+
+Foxhole publishes the next update on the Steam `devbranch` beta before it goes live. Set
+`STEAM_BETA_BRANCHES=devbranch` in `.env` and FDE installs it as a second copy of the game
+(`-beta devbranch`, volume `foxhole_game_beta`, about 26 GB more) and extracts it after the live game:
+
+- if the devbranch is on a newer update (for example 68 while live is 67), it is written to `output/dev-68/`,
+  with `"SteamBranch": "devbranch"` in `version.json`. Its `changes.json` lists what changes compared with live;
+- `update-XX/` folders only ever contain live data, so consumers that only want released data read those;
+- `dev-XX/` has no `mods/` folder: mod PAKs (clean icons...) target the live game and are not extracted for the devbranch;
+- only one `dev-XX/` folder is kept, and it is removed as soon as Update XX is live. `update-XX/` is then a fresh
+  extraction of the live game, never a copy of the devbranch data.
+
+Only the `KEEP_UPDATES` newest `update-XX/` folders are kept (3 by default); older ones are deleted.
+
+`output/latest.json` gives the latest folder for each branch:
+
+```json
+{
+  "public": { "GameVersion": "1.67.10.2", "Directory": "update-67", "SteamBuildId": "26058282" },
+  "devbranch": { "GameVersion": "1.68.0.1", "Directory": "dev-68", "SteamBuildId": "..." }
+}
+```
+
+Inside an update folder:
+
+```text
+update-XX/
 ├── catalog.json
 ├── version.json
 ├── changes.json

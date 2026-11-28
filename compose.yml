@@ -10,6 +10,7 @@ services:
     tty: true
     volumes:
       - foxhole_game:/game
+      - foxhole_game_beta:/game-beta
       - steam_config:/opt/steamcmd/config
       - steam_home:/root/.steam
       - ./config/extraction.json:/app/config/extraction.json:ro
@@ -28,6 +29,7 @@ services:
       - .env
     volumes:
       - foxhole_game:/game
+      - foxhole_game_beta:/game-beta
       - steam_config:/opt/steamcmd/config
       - steam_home:/root/.steam
       - ./config/extraction.json:/app/config/extraction.json:ro
@@ -38,5 +40,6 @@ services:
 
 volumes:
   foxhole_game:
+  foxhole_game_beta:
   steam_config:
   steam_home:
