@@ -1,6 +1,8 @@
 {
   "GeneratedAt": "2026-11-20T01:03:08.5449501+00:00",
   "SteamBuildId": "26058282",
+  "GameVersion": "1.67.10.2",
+  "GameUpdate": 67,
   "GameDirectory": "/game",
   "ExportedPackages": 4232,
   "CatalogEntries": 931,
