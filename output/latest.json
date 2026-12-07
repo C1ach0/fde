@@ -1,4 +1,3 @@
 {
-  "public": { "GameVersion": "1.67.10.2", "Directory": "update-67", "SteamBuildId": "26058282" },
-  "devbranch": { "GameVersion": "1.68.12.0", "Directory": "dev-68", "SteamBuildId": "26978095" }
+  "public": { "GameVersion": "1.68.20.0", "Directory": "update-68", "SteamBuildId": "27156687" }
 }
