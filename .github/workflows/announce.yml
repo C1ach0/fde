@@ -1,0 +1,39 @@
+name: Announce new data
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "output/**"
+  workflow_dispatch:
+    inputs:
+      before:
+        description: "Compare from this commit (default: the parent of the latest commit)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: announce
+  cancel-in-progress: false
+
+jobs:
+  announce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Post the announcement to Discord
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          BEFORE: ${{ github.event.before || inputs.before }}
+        run: |
+          if [ -z "$DISCORD_WEBHOOK_URL" ]; then
+            echo "::warning::The DISCORD_WEBHOOK_URL secret is not set: no announcement."
+            exit 0
+          fi
+          python3 .github/scripts/announce.py "${BEFORE:-HEAD~1}" "$GITHUB_SHA"
